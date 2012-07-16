@@ -1,4 +1,4 @@
-You have to override the `Application.init()` method and call `Bootstrap.install(settings)` where `settings` is a new instance of `BoostrapSettings` or your own implementation of `IBootstrapSettings`.  
+You have to override the `Application.init()` method and call `Bootstrap.install(this, settings)` where `settings` is a new instance of `BoostrapSettings` or your own implementation of `IBootstrapSettings`.  
 
 ```java
     /**

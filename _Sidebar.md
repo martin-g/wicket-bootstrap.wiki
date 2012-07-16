@@ -1,7 +1,9 @@
 ### Main
 * [Home](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/Home)
 * [Demo](http://wb.agilecoders.de/demo)
- 
+
+### Configuration
+* [Bootstrap Settings](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/BootstrapSettings) 
 
 ### Navigation
 * [Navbar](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/Navbar)

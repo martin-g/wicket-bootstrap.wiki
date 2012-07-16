@@ -5,3 +5,7 @@
 
 ### Navigation
 * [Navbar](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/Navbar)
+
+### Additional Information
+* [Twitter Bootstrap](http://twitter.github.com/bootstrap/)
+* [Apache Wicket](http://wicket.apache.org/)

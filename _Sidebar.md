@@ -9,3 +9,6 @@
 ### Additional Information
 * [Twitter Bootstrap](http://twitter.github.com/bootstrap/)
 * [Apache Wicket](http://wicket.apache.org/)
+
+### Continuous Integration
+* [![Build Status](https://buildhive.cloudbees.com/job/l0rdn1kk0n/job/wicket-bootstrap/badge/icon)](https://buildhive.cloudbees.com/job/l0rdn1kk0n/job/wicket-bootstrap/)

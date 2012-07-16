@@ -30,7 +30,8 @@ The wicket markup for the `Navbar` component must be a `div` tag else you will g
 
 The default implementation of the `Navbar` component adds automatically all necessary markup to react on different resolutions (Smartphone, Tablet, Browser). It wraps the nav content in a containing div, .nav-collapse.collapse, and adds the navbar toggle button, .btn-navbar.
 
-![navbar with responsive design (closed)](http://agilecoders.de/wicket/navbar-responsive-closed.png) > ![navbar with responsive design (opened)](http://agilecoders.de/wicket/navbar-responsive-opened.png)
+>![navbar with responsive design (closed)](http://agilecoders.de/wicket/navbar-responsive-closed.png)
+>![navbar with responsive design (opened)](http://agilecoders.de/wicket/navbar-responsive-opened.png)
 
 ```html
     <div class="navbar">

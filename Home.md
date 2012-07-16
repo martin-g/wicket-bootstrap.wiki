@@ -1,4 +1,5 @@
 > You can see wicket-bootstrap in action on a [Demo](http://wb.agilecoders.de/demo) page.
+>
 > ![Home](http://agilecoders.de/wicket/home.png)
 
 # Components

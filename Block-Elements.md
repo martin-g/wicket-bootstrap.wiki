@@ -1,6 +1,6 @@
 ## Heading
 
-> [Heading h1 to h6](http://agilecoders.de/wicket/heading.png)
+> ![Heading h1 to h6](http://agilecoders.de/wicket/heading.png)
 
 The `Heading` component simply asserts the correct html tag `h1` to `h6`. You can use the `Heading` component, which inherits from `org.apache.wicket.markup.html.basic.Label`:
 

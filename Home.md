@@ -1,5 +1,6 @@
-You can see wicket-bootstrap in action on a [Demo](http://wb.agilecoders.de/demo) page.
+> You can see wicket-bootstrap in action on a [Demo](http://wb.agilecoders.de/demo) page.
 
 # Components
+
 ## Navigation
-[Navbar](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/Navbar)
+1. [Navbar](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/Navbar)

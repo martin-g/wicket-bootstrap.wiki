@@ -21,3 +21,32 @@ The wicket markup for the `Navbar` component must be a `div` tag else you will g
     <body>
         <div wicket:id="wicket-markup-id"></div>
     </body>
+
+## Responsive Design
+
+The default implementation of the `Navbar` component adds automatically all necessary markup to react on different resolutions (Smartphone, Tablet, Browser). It wraps the nav content in a containing div, .nav-collapse.collapse, and adds the navbar toggle button, .btn-navbar.
+
+![navbar with responsive design (closed)](http://agilecoders.de/wicket/navbar-responsive-closed.png) > ![navbar with responsive design (opened)](http://agilecoders.de/wicket/navbar-responsive-opened.png)
+
+    <div class="navbar">
+      <div class="navbar-inner">
+        <div class="container">
+     
+          <!-- .btn-navbar is used as the toggle for collapsed navbar content -->
+          <a class="btn btn-navbar" data-toggle="collapse" data-target=".nav-collapse">
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+            <span class="icon-bar"></span>
+          </a>
+     
+          <!-- Be sure to leave the brand out there if you want it shown -->
+          <a class="brand" href="#">Project name</a>
+     
+          <!-- Everything you want hidden at 940px or less, place within here -->
+          <div class="nav-collapse">
+            <!-- .nav, .navbar-search, .navbar-form, etc -->
+          </div>
+ 
+        </div>
+      </div>
+    </div>

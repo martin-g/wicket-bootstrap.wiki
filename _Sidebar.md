@@ -10,7 +10,7 @@
 * [Block Elements](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/Block-Elements)
 
 ### Everything Else
-* [Helper](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/Helper
+* [Helper](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/Helper)
 
 ### Additional Information
 * [Twitter Bootstrap](http://twitter.github.com/bootstrap/)

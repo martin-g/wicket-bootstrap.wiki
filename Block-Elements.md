@@ -17,6 +17,8 @@ heading.add(new HeadingBehavior());
 add(heading);
 ```
 
+the associated markup has to be look like this:
+
 ```html
 <body>
     <h1 wicket:id='wicket-markup-id'>Heading Title</h1>

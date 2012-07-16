@@ -6,21 +6,25 @@ An example of a static (not fixed to the top) navbar with project name, navigati
 ## Navbar Wicket Component
 This is a sample implementation of the Navbar component. The Navbar component adds the necessary css class names (e.g. active state of buttons).
 
-    Navbar navbar = new Navbar("wicket-markup-id");
-    navbar.fluid();
-    navbar.brandName(Model.of("Project name"));
+```java
+Navbar navbar = new Navbar("wicket-markup-id");
+navbar.fluid();
+navbar.brandName(Model.of("Project name"));
     
-    navbar.addButton(Position.LEFT,
-            new NavbarButton<Home>(Home.class, Model.of("Home")),
-            new NavbarButton<LinkPage>(LinkPage.class, Model.of("Link")),
-            ...);
+navbar.addButton(Position.LEFT,
+        new NavbarButton<Home>(Home.class, Model.of("Home")),
+        new NavbarButton<LinkPage>(LinkPage.class, Model.of("Link")),
+        ...);
+```
 
 ## Navbar Wicket Markup
 The wicket markup for the `Navbar` component must be a `div` tag else you will get a MarkupException while rendering the page.
 
-    <body>
-        <div wicket:id="wicket-markup-id"></div>
-    </body>
+```html
+<body>
+    <div wicket:id="wicket-markup-id"></div>
+</body>
+```
 
 ## Responsive Design
 
@@ -28,6 +32,7 @@ The default implementation of the `Navbar` component adds automatically all nece
 
 ![navbar with responsive design (closed)](http://agilecoders.de/wicket/navbar-responsive-closed.png) > ![navbar with responsive design (opened)](http://agilecoders.de/wicket/navbar-responsive-opened.png)
 
+```html
     <div class="navbar">
       <div class="navbar-inner">
         <div class="container">
@@ -50,3 +55,4 @@ The default implementation of the `Navbar` component adds automatically all nece
         </div>
       </div>
     </div>
+```

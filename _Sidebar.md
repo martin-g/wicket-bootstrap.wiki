@@ -3,6 +3,7 @@
 * [Demo](http://wb.agilecoders.de/demo)
 
 ### Configuration
+* [Setup](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/Setup) 
 * [Bootstrap Settings](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/BootstrapSettings) 
 
 ### Components

@@ -3,7 +3,8 @@
 > ![Home](http://agilecoders.de/wicket/home.png)
 
 ## Configuration
-1. [Bootstrap Settings](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/BootstrapSettings)
+1. [Setup](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/Setup) 
+2. [Bootstrap Settings](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/BootstrapSettings)
 
 ## Components
 1. [Navbar](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/Navbar)

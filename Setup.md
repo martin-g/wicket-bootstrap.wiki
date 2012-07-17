@@ -30,6 +30,6 @@ To use always the latest stable version, you can use the `versions-maven-plugin`
 
 Now you are able to use the following (shortened) list of mvn goals:
 * `versions:display-dependency-updates` scans a project's dependencies and produces a report of those dependencies which have newer versions available.
-* `versions:display-plugin-updates' scans a project's plugins and produces a report of those plugins which have newer versions available.
+* `versions:display-plugin-updates` scans a project's plugins and produces a report of those plugins which have newer versions available.
 * `versions:display-property-updates` scans a projectand produces a report of those properties which are used to control artifact versions and which properies have newer versions available.
 * [more](http://mojo.codehaus.org/versions-maven-plugin/)

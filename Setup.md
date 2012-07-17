@@ -1,4 +1,4 @@
-## Maven
+## As Maven dependency
 > The sync with maven central is not active now, so this setup won't work. Issue is linked here: [Issue 2](https://github.com/l0rdn1kk0n/wicket-bootstrap/issues/2)
 
 Just add the following dependency to your `pom.xml`:
@@ -33,3 +33,7 @@ Now you are able to use the following (shortened) list of mvn goals:
 * `versions:display-plugin-updates` scans a project's plugins and produces a report of those plugins which have newer versions available.
 * `versions:display-property-updates` scans a projectand produces a report of those properties which are used to control artifact versions and which properies have newer versions available.
 * [more](http://mojo.codehaus.org/versions-maven-plugin/)
+
+## As a library
+
+Download and add the latest bootstrap-?.?.?.jar to your library path. You can use the github rss feed to stay up2date.

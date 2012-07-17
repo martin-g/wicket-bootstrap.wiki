@@ -34,7 +34,7 @@ Navbar navbar = new Navbar("wicket-markup-id");
 navbar.addButton(Position.RIGHT,
                   new NavbarDropDownButton("button").setButtonLabel(Model.of("More..."))
                           .addMenuButton(new MenuPageButton<Home>(Home.class, Model.of("Overview")).setIcon(new Icon(IconType.Home)),
-                                         new MenuDividerButton(),
+                                         new MenuDivider(),
                                          new MenuHeader(Model.of("Header")),
                                          new MenuPageButton<Scaffolding>(Scaffolding.class, Model.of("Scaffolding")).setIcon(new Icon(IconType.AlignJustify))));
 ```

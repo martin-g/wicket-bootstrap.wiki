@@ -19,3 +19,4 @@
 
 ## Everything Else
 1. [Helper](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/Helper)
+2. [Wicket6 Bootstrap API](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/Wicket6-Bootstrap)

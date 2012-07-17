@@ -1,5 +1,4 @@
 ## As Maven dependency
-> The sync with maven central is not active now, so this setup won't work. Issue is linked here: [Issue 2](https://github.com/l0rdn1kk0n/wicket-bootstrap/issues/2)
 
 Just add the following dependency to your `pom.xml`:
 

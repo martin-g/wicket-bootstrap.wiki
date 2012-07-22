@@ -8,6 +8,6 @@ public void renderHead(IHeaderResponse response) {
 
     Bootstrap.renderHead(response);
 }
-````
+```
 
 This will render a dependency to the Twitter bootstrap CSS and JS files, including the required dependency to JQuery.

@@ -16,6 +16,7 @@
 ## Components
 1. [Navbar](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/Navbar)
 2. [Block Elements](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/Block-Elements)
+3. [Themes](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/Themes)
 
 ## Everything Else
 1. [Helper](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/Helper)

@@ -43,4 +43,4 @@ public interface ActiveThemeProvider {
      */
     void setActiveTheme(Theme theme);
 }
-``
+```

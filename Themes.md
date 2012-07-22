@@ -23,7 +23,7 @@ public interface ThemeProvider {
 public interface ActiveThemeProvider {
 
     /**
-     * returns the current active theme (can user/session specific). If none is
+     * returns the current active theme (can be user/session scoped). If none is
      * set a default theme should be returned (implementation specific).
      * There is a session scoped implementation: {@code SessionThemeProvider}
      *

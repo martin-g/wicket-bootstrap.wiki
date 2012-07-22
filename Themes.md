@@ -1,3 +1,5 @@
+> By default wicket-bootstrap uses the `BootswatchThemeProvider`, which provides access to all free bootswatch themes ([link](http://bootswatch.com/)), and the `SessionThemeProvider`, which uses the `Session` to store and read the active theme.
+>
 > ![superhero theme](http://agilecoders.de/wicket/superhero.png)
 
 ## Usage

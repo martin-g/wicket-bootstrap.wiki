@@ -2,6 +2,8 @@
 
 ## Usage
 
+All theme specific css files will be rendered automatically by `BootstrapBaseBahavior`. You can access the available themes by calling `List<Theme> Bootstrap.getSettings(application).getThemeProvider().available()`. If you want to change the active theme just update the `ActiveThemeProvider` by calling `Bootstrap.getSettings(application).getActiveThemeProvider().setActiveTheme(theme or theme name)`.
+
 ## Theme Provider
 
 ```java

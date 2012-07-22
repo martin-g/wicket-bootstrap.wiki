@@ -17,6 +17,7 @@
 ### Additional Information
 * [Twitter Bootstrap](http://twitter.github.com/bootstrap/)
 * [Apache Wicket](http://wicket.apache.org/)
+* [Bootswatch](http://bootswatch.com/)
 * [Apache Wicket6 API](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/Wicket6-Bootstrap)
 
 ### Continuous Integration

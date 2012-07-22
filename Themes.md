@@ -4,6 +4,26 @@
 
 All theme specific css files will be rendered automatically by `BootstrapBaseBahavior`. You can access the available themes by calling `List<Theme> Bootstrap.getSettings(application).getThemeProvider().available()`. If you want to change the active theme just update the `ActiveThemeProvider` by calling `Bootstrap.getSettings(application).getActiveThemeProvider().setActiveTheme(theme or theme name)`.
 
+### Create Theme Button Component
+```java
+IBootstrapSettings settings = Bootstrap.getSettings(getApplication());
+List<Theme> themes = settings.getThemeProvider().available();
+for (Theme theme : themes) {
+       PageParameters params = new PageParameters();
+       params.set("theme", theme.name());
+       dropdown.addMenuButton(new MenuPageButton<Page>(getPage().getPageClass(), params, Model.of(theme.name())));
+}
+```
+
+### Updating active theme
+```java
+StringValue theme = pageParameters.get("theme");
+if (!theme.isEmpty()) {
+    IBootstrapSettings settings = Bootstrap.getSettings(getApplication());
+    settings.getActiveThemeProvider().setActiveTheme(theme.toString(""));
+}
+```
+
 ## Theme Provider
 
 ```java

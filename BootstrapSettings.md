@@ -17,7 +17,7 @@ You have to override the `Application.init()` method and call `Bootstrap.install
 
 ## Interface
 
-``java
+```java
 public interface IBootstrapSettings {
 
     /**

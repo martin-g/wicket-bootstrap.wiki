@@ -1,5 +1,7 @@
 ## Html Tag
 
+The `HtmlTag` is a `TransparentWebMarkupContainer` which adds some attributes like `lang` and `class` to the html tag.
+
 ```java
 new HtmlTag("html").locale(Locale.ENGLISH)
 ```

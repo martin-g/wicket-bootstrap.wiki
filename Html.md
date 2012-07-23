@@ -33,7 +33,7 @@ add(new MetaTag("author", Model.of("author"), Model.of("Michael Haitz <michael.h
 ```
 ```html
 <!DOCTYPE html>
-<html xmlns:wicket="http://wicket.apache.org">
+<html>
     <head>
         <meta wicket:id="viewport">
         <meta wicket:id="description">

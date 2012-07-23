@@ -7,6 +7,7 @@
 * [Bootstrap Settings](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/BootstrapSettings) 
 
 ### Components
+* [Html](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/Html)
 * [Themes](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/Themes)
 * [Navbar](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/Navbar)
 * [Block Elements](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/Block-Elements)

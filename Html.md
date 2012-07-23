@@ -24,6 +24,7 @@ the generated markup will look like (with useModernizr(true)):
 ## Meta Tag
 
 A `MetaTag` gives you a simple ability to add meta tags to your page header. It automatically detects the correct attribute name for most of the `http-equiv` tags like `Content-Type` or `Refresh`, also it is possible to override this behavior by adding a `MetaTag.Type`: `new MetaTag("id", Model.of("name")).type(MetaTag.Type.HttpEquiv)`. 
+There are also some predefined meta tags like `ChromeFrameMetaTag` and `OptimizedMobileViewportMetaTag`.
 
 ```java
 add(new OptimizedMobileViewportMetaTag("viewport"));

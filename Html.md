@@ -8,7 +8,7 @@ new HtmlTag("html").locale(Locale.ENGLISH)
 <!DOCTYPE html>
 <html wicket:id="html" xmlns:wicket="http://wicket.apache.org">
     <head>
-``
+```
 
 the generated markup will look like (with useModernizr(true)):
 

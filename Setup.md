@@ -6,7 +6,7 @@ Just add the following dependency to your `pom.xml`:
 <dependency>
     <groupId>de.agilecoders.wicket</groupId>
     <artifactId>bootstrap</artifactId>
-    <version>0.4.1</version>
+    <version>0.5.0</version>
 </dependency>
 ```
 

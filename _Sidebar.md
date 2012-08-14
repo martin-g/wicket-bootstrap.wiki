@@ -14,6 +14,7 @@
 
 ### Everything Else
 * [Helper](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/Helper)
+* [LessCompiler](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/LessCompiler)
 
 ### Additional Information
 * [Twitter Bootstrap](http://twitter.github.com/bootstrap/)

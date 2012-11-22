@@ -10,6 +10,8 @@ Just add the following dependency to your `pom.xml`:
 </dependency>
 ```
 
+You can find all released versions here: [Maven Central](http://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22de.agilecoders.wicket%22%20AND%20a%3A%22bootstrap%22)
+
 ### Stay up2date
 
 To use always the latest stable version, you can use the [versions-maven-plugin](http://mojo.codehaus.org/versions-maven-plugin/). Just add the plugin to your build section inside your pom.

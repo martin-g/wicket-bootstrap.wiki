@@ -38,3 +38,7 @@ Now you are able to use the following (shortened) list of mvn goals:
 ## As a library
 
 Download and add the latest bootstrap-?.?.?.jar to your library path. You can use the github rss feed to stay up2date.
+
+# Next Step
+
+After adding wicket-bootstrap dependency to your project you are able to add [BootstrapSettings](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/BootstrapSettings) to your application.

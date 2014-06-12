@@ -5,11 +5,13 @@
 ### Configuration
 * [Setup](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/Setup) 
 * [Bootstrap Settings](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/BootstrapSettings) 
+* [LESS Settings](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/LessSettings) 
 
-### Components
-* [Html](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/Html)
-* [Themes](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/Themes)
+### Core-Components
+* [Buttons](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/Buttons)
+* [Forms](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/Forms)
 * [Navbar](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/Navbar)
+* [Icons](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/Icons)
 * [Block Elements](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/Block-Elements)
 
 ### Everything Else

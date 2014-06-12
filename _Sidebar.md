@@ -13,6 +13,7 @@
 * [Navbar](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/Navbar)
 * [Icons](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/Icons)
 * [Block Elements](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/Block-Elements)
+* [Html](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/Html)
 
 ### Everything Else
 * [Helper](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/Helper)

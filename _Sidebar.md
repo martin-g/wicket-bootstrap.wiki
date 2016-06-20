@@ -20,7 +20,7 @@
 * [LessCompiler](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/LessCompiler)
 
 ### Additional Information
-* [Twitter Bootstrap](http://twitter.github.com/bootstrap/)
+* [Twitter Bootstrap](http://getbootstrap.com/)
 * [Apache Wicket](http://wicket.apache.org/)
 * [Bootswatch](http://bootswatch.com/)
 * [Apache Wicket6 API](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/Wicket6-Bootstrap)

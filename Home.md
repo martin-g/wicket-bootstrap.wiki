@@ -1,13 +1,19 @@
 ## Information
 
-> Wicket is currently working on its own Twitter-Bootstrap integration, but i will continue developing wicket-bootstrap till they have a stable version with the same feature set. Also i try to be API compatible to make it simpler to migrate to the wicket implementation. All implemented API compatible components are documented [here](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/Wicket6-Bootstrap). 
-> You can find an experimental version on maven central: [org.apache.wicket:wicket-bootstrap:0.1](http://search.maven.org/#search%7Cga%7C1%7Corg.apache.wicket.wicket-bootstrap)
-> Also there is a wicket announcement on their website: [Blog](http://wicket.apache.org/2012/07/16/wicket-6.0.0-beta3-released.html).
+Wicket Bootstrap is an integration between [Apache Wicket](http://wicket.apache.org/) and [Bootstrap](http://getbootstrap.com/)
+Its aim is to provide out of the box Wicket components and behaviors so you could start using Bootstrap in your Wicket application.
 
+**wicket-bootstrap-core** module provides integration with Bootstrap itself.
 
-> You can see wicket-bootstrap in action on a [Demo](http://wb.agilecoders.de/demo) page.
->
-> ![Home](http://agilecoders.de/wicket/home.png)
+**wicket-bootstrap-extensions** module provides integration with third party Bootstrap widgets.
+
+**wicket-bootstrap-less** module provides functionality to compile [Less](http://lesscss.org/) to CSS on-the-fly (i.e. at runtime).
+
+**wicket-bootstrap-themes** module provides integration with Bootstrap themes/skins
+
+## Demo
+> You can see wicket-bootstrap in action on a [Demo](http://wb-mgrigorov.rhcloud.com/) page.
+
 
 ## Configuration
 1. [Setup](https://github.com/l0rdn1kk0n/wicket-bootstrap/wiki/Setup) 

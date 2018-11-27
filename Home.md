@@ -1,6 +1,6 @@
 ## Information
 
-Wicket Bootstrap is an integration between [Apache Wicket](http://wicket.apache.org/) and [Bootstrap](http://getbootstrap.com/)
+Wicket Bootstrap is an integration between [Apache Wicket](http://wicket.apache.org/) and [Bootstrap](http://getbootstrap.com/).
 Its aim is to provide out of the box Wicket components and behaviors so you could start using Bootstrap in your Wicket application.
 
 **wicket-bootstrap-core** module provides integration with Bootstrap itself.
